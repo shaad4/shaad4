@@ -2,146 +2,99 @@
 
 # Mohammed Shaad N
 
-**Backend Engineer · Distributed Systems · Microservices · AI Workflows**
+### Backend-Focused Full-Stack Engineer
+**Python · Django · FastAPI · React · Distributed Systems**
 
-*Building reliable backends, event-driven systems, and the infrastructure behind intelligent products.*
+*Building reliable software — from APIs and asynchronous workers to full-stack SaaS products.*
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-shaad.site-4F46E5?style=flat-square&logo=googlechrome&logoColor=white)](https://shaad.site)
-[![GitHub](https://img.shields.io/badge/GitHub-shaad4-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shaad4)
-![Open to Work](https://img.shields.io/badge/Open%20to%20Work-Backend%20%2F%20Full--Stack-0F6E56?style=flat-square)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammed-shaad-n/)
+[![Relay](https://img.shields.io/badge/Relay-Live_Platform-0F6E56?style=flat-square)](https://relay.shaad.site)
+![Open to Work](https://img.shields.io/badge/Open_to_Work-Backend_%2F_Full--Stack-0F6E56?style=flat-square)
 
-📍 Kerala, India · Open to remote and full-time product engineering roles
+📍 Kerala, India · Open to full-time backend and full-stack engineering opportunities
 
 </div>
 
 ---
 
-### Hey, I'm Shaad 👋
+## 👋 About Me
 
-I build the **backend systems that make SaaS products work**: APIs, authentication, multi-tenant data boundaries, asynchronous execution, and real-time features.
+I'm a Python-focused full-stack developer who enjoys solving the engineering challenges behind real products: **API design, authentication, multi-tenancy, asynchronous processing, distributed communication, and deployment**.
 
-My journey started with **Django + DRF** and has expanded into **FastAPI microservices, Apache Kafka, gRPC, PostgreSQL, and AI-powered workflows**. I enjoy understanding how systems behave end to end — from a request entering an API gateway to a worker processing an event and persisting a reliable result.
+I work across the stack with **Django, FastAPI, React, Next.js, and PostgreSQL**. My projects include a deployed AI workflow automation platform and a multi-tenant client management SaaS.
 
-**Right now:** Building [**Relay**](https://github.com/shaad4/relay-workflow-automation), a multi-tenant workflow automation platform, and developing its RAG/AI capabilities.
+I care about **clear architecture, maintainable code, testing, and building systems that behave reliably beyond local development**.
 
----
+## 🚀 Selected Projects
 
-## 🚀 Featured Project — Relay
+### [Relay | AI Workflow Automation Platform](https://relay.shaad.site) · **Deployed**
 
-**Multi-Tenant · Event-Driven · AI Workflow Automation** · `Actively building`
+**Individual project | FastAPI · Next.js · PostgreSQL · Kafka · gRPC · Redis · Kubernetes**
 
-[![View Relay](https://img.shields.io/badge/Explore-Relay%20Repository-4F46E5?style=flat-square&logo=github&logoColor=white)](https://github.com/shaad4/relay-workflow-automation)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=flat-square)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+A full-stack platform for designing and executing workflows using webhooks, schedules, integrations, AI nodes, and retrieval-augmented generation.
 
-Relay lets teams model business processes as visual workflows triggered by webhooks, manual runs, or schedules. Its architecture separates **identity, workflow definitions, integrations, execution, actions, and knowledge retrieval** into focused services.
+- Designed **7 FastAPI microservices** for authentication, workflow management, integrations, actions, execution, and RAG, behind an API gateway.
+- Reworked a sequential execution approach into a **PostgreSQL-backed asynchronous worker pool** supporting concurrent workflow processing and execution history.
+- Implemented **Kafka-based events, gRPC service communication, JWT authentication, and workspace-aware access controls**.
+- Integrated **RAG/pgvector and MCP tools** into the workflow automation ecosystem.
+- Deployed the platform on **Oracle Cloud using K3s**, with container images published through **GitHub Actions, GHCR, and multi-architecture builds**.
 
-**A look at the execution path:**
+**[🌐 Try Relay](https://relay.shaad.site) · [💻 Source Code](https://github.com/shaad4/relay-workflow-automation)**
 
-```mermaid
-flowchart LR
-    W["External Webhook"] --> I["Integration Service"]
-    I --> K[("Kafka<br/>workflow.triggered")]
-    K --> E["Execution Service"]
-    E -->|gRPC| F["Workflow Service"]
-    E -->|gRPC| A["Action Service"]
-    E -.->|RAG nodes| R["RAG Service"]
-    A --> X["External APIs / Email / Payments"]
-```
+### [Groven | Multi-Tenant Client Management SaaS](https://groven.in) · **Deployed**
 
-**What I've been engineering:**
+**Individual project | Django · DRF · React · PostgreSQL · Redis · Celery · Channels**
 
-- **Service boundaries:** FastAPI services with their own PostgreSQL data models; REST at the gateway, **gRPC + Protocol Buffers** for synchronous service calls, and **Kafka** for asynchronous events.
-- **Identity and isolation:** Workspace-aware authentication, **JWT access/refresh tokens**, Argon2id password hashing, and ownership checks when resolving workflow resources.
-- **Webhook-to-execution pipeline:** Tokenized webhook ingestion, optional secret verification, a `workflow.triggered` Kafka event, and consumption by the execution service.
-- **Workflow engine:** Version-specific graph loading, node/edge traversal, condition and approval paths, and expression resolution such as `{{trigger.data.user.email}}`.
-- **Connector execution:** An action registry for HTTP requests, email, and payment integrations, keeping external side effects behind dedicated connector interfaces.
-- **Async persistence:** **SQLAlchemy 2**, async sessions, **Alembic migrations**, and PostgreSQL-backed service state.
+A SaaS platform that helps freelancers and agencies manage client onboarding, requests, files, communication, and subscriptions.
 
-**Currently developing:** Document ingestion, chunking, embeddings, and tenant-scoped retrieval using **RAG + pgvector**, alongside stronger execution reliability and observability.
+- Developed **tenant-aware APIs and role-based access controls** for providers and clients.
+- Built **React dashboards and client portals** for request tracking and collaboration.
+- Implemented **real-time messaging with Django Channels/WebSockets** and background tasks with Celery.
+- Integrated **file uploads, email workflows, and Stripe subscription billing**.
 
-> **Engineering focus:** Understand the full flow, preserve workspace boundaries, and make distributed execution easier to reason about and debug.
+**[🌐 Live Platform](https://groven.in) · [💻 Source Code](https://github.com/shaad4/groven-platform)**
+
+### HireD | Multi-Platform Workforce & Driver Management
+
+**Team project · Backend & Documentation Contributor | Web · Flutter · Supabase**
+
+Contributed to a team-built platform spanning **admin and business-partner web interfaces and a Flutter driver application**, with backend integrations and project documentation.
+
+**[🎬 Watch Demo](https://youtu.be/EZfPAWSc5Ww)**
 
 ---
 
-## 🌿 Another Project — Groven
+## 🛠️ Technical Skills
 
-**White-Label Multi-Tenant SaaS for Freelancers & Agencies**
+| Area | Technologies |
+|---|---|
+| **Backend** | Python, Django, Django REST Framework, FastAPI, SQLAlchemy, REST APIs |
+| **Frontend** | React, Next.js, JavaScript, Tailwind CSS |
+| **Databases & Messaging** | PostgreSQL, Redis, Apache Kafka, pgvector |
+| **Architecture** | Microservices, gRPC, Protocol Buffers, asynchronous processing, multi-tenancy |
+| **AI & Automation** | RAG, workflow orchestration, MCP integrations |
+| **DevOps & Quality** | Docker, Kubernetes (K3s), GitHub Actions, GHCR, Linux, pytest, CI/CD |
 
-[![View Groven](https://img.shields.io/badge/Explore-Groven%20Repository-0F6E56?style=flat-square&logo=github&logoColor=white)](https://github.com/shaad4/groven-platform)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+## 🧩 Engineering Approach
 
-A client-management SaaS with branded subdomain portals, request tracking, live notifications, and real-time communication.
+- **Build end to end:** From database design and API contracts to UI integration and deployment.
+- **Design for reliability:** Favor clear service boundaries, asynchronous workloads, validation, and traceable execution paths.
+- **Verify changes:** Use automated tests, linting, security checks, and CI pipelines.
+- **Keep improving:** Learn from architectural feedback and refine systems based on actual bottlenecks.
 
-- **Multi-tenant identity:** One global user identity across portals, with membership-based roles and tenant-scoped access.
-- **Backend structure:** Django REST Framework with a **service/repository layer** for clearer separation of HTTP, business logic, and persistence.
-- **Real-time communication:** **Django Channels + WebSockets**, backed by Redis channel layers.
-- **Background processing:** **Celery + Redis** for async work and scheduled tasks, with Docker-based deployment workflows.
+## 🏆 Beyond Projects
 
----
-
-## 🧰 Engineering Toolbox
-
-**Backend & APIs**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![DRF](https://img.shields.io/badge/Django%20REST%20Framework-092E20?style=flat-square)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square)
-![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square)
-
-**Distributed Systems & Messaging**  
-![Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=flat-square)
-![Protobuf](https://img.shields.io/badge/Protocol%20Buffers-526E8C?style=flat-square)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
-
-**Data & AI**  
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=flat-square)
-![Alembic](https://img.shields.io/badge/Alembic-6C757D?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG-Learning%20%26%20Building-4F46E5?style=flat-square)
-
-**Frontend, Infrastructure & Quality**  
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
-
----
-
-## 🧠 Problems I Like Working On
-
-`API Design` · `Microservice Boundaries` · `Event-Driven Architecture` · `Workflow Orchestration` · `Multi-Tenancy` · `Authentication & Authorization` · `Async Python` · `Database Design` · `Distributed System Reliability` · `RAG`
-
-**Beyond code:** 🥉 **3rd place — Codex Community Hackathon, Calicut** (my first hackathon).
-
----
-
-## 📈 GitHub Contributions
-
-[![Contribution activity](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shaad4&theme=github_dark)](https://github.com/shaad4)
-
-![GitHub statistics](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shaad4&theme=github_dark)
-![Languages across repositories](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shaad4&theme=github_dark)
-
-<sub>These cards are generated by a third-party service from public GitHub activity; private contributions may not appear.</sub>
+🥉 **3rd Place — Codex Community Hackathon, Calicut**
 
 ---
 
 <div align="center">
 
-**Interested in backend engineering, distributed systems, and building useful products?**
+### Let's Build Something Useful
 
-[**Portfolio**](https://shaad.site) · [**GitHub**](https://github.com/shaad4) · [**Relay**](https://github.com/shaad4/relay-workflow-automation) · [**Groven**](https://github.com/shaad4/groven-platform)
+Interested in **backend engineering, full-stack product development, distributed systems, and AI-powered applications**.
 
-*Open to full-time backend and full-stack engineering opportunities.*
+**[Portfolio](https://shaad.site) · [LinkedIn](https://www.linkedin.com/in/mohammed-shaad-n/) · [GitHub](https://github.com/shaad4)**
 
 </div>
