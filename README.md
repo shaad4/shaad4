@@ -9,7 +9,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-shaad.site-4F46E5?style=flat-square&logo=googlechrome&logoColor=white)](https://shaad.site)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammed-shaad-n/)
-[![Relay](https://img.shields.io/badge/Relay-Live_Platform-0F6E56?style=flat-square)](https://relay.shaad.site)
+[![Relay](https://img.shields.io/badge/Relay-Live_Platform-0F6E56?style=flat-square)](https://relay.shaadn.in/)
 ![Open to Work](https://img.shields.io/badge/Open_to_Work-Backend_%2F_Full--Stack-0F6E56?style=flat-square)
 
 📍 Kerala, India · Open to full-time backend and full-stack engineering opportunities
@@ -28,7 +28,7 @@ I care about **clear architecture, maintainable code, testing, and building syst
 
 ## 🚀 Selected Projects
 
-### [Relay | AI Workflow Automation Platform](https://relay.shaad.site) · **Deployed**
+### [Relay | AI Workflow Automation Platform](https://relay.shaadn.in/) · **Deployed**
 
 **Individual project | FastAPI · Next.js · PostgreSQL · Kafka · gRPC · Redis · Kubernetes**
 
@@ -40,7 +40,7 @@ A full-stack platform for designing and executing workflows using webhooks, sche
 - Integrated **RAG/pgvector and MCP tools** into the workflow automation ecosystem.
 - Deployed the platform on **Oracle Cloud using K3s**, with container images published through **GitHub Actions, GHCR, and multi-architecture builds**.
 
-**[🌐 Try Relay](https://relay.shaad.site) · [💻 Source Code](https://github.com/shaad4/relay-workflow-automation)**
+**[🌐 Try Relay](https://relay.shaadn.in/) · [💻 Source Code](https://github.com/shaad4/relay-workflow-automation)**
 
 ### [Groven | Multi-Tenant Client Management SaaS](https://groven.in) · **Deployed**
 
